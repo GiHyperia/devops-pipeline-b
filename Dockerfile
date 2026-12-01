@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # Buenas prácticas: sin ficheros .pyc y logs sin buffer
 ENV PYTHONDONTWRITEBYTECODE=1 \
